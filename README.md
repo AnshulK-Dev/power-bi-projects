@@ -1,2 +1,2 @@
-# power-bi-projects
-A collection of Power BI dashboards and business intelligence projects
+# ecommerce-sales-analysis-powerbi
+Interactive E-Commerce Sales Analytics Dashboard built using Microsoft Power BI, DAX and data visualization techniques.
